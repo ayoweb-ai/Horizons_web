@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BACY Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<header class="header">
+  <h2 class="logo">BACY Dashboard</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="features.html">Features</a>
+  </nav>
+</header>
+
+<section class="dashboard">
+  <h1>Manage Your Blog Posts</h1>
+
+  <form id="blogForm">
+    <input type="text" id="title" placeholder="Post Title" required>
+    <textarea id="content" placeholder="Write your post..." required></textarea>
+    <input type="file" id="imageUpload" accept="image/*">
+    <button type="submit">Publish Post</button>
+  </form>
+
+  <div class="posts-grid" id="postsGrid"></div>
+</section>
+
+<footer class="footer">
+  <p>© 2025 BACY. All rights reserved.</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

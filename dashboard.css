@@ -1,0 +1,116 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f5efe6;
+  color: #333;
+}
+
+.header {
+  background-color: #8b5e3c;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  align-items: center;
+}
+
+.header a {
+  color: #f5efe6;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.dashboard {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+#blogForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+#blogForm input, #blogForm textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#blogForm button {
+  background-color: #8b5e3c;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+#blogForm button:hover {
+  background-color: #70482d;
+}
+
+/* Grid layout for posts */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.post-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.post-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.post-card h3 {
+  margin: 10px 0 5px;
+  color: #8b5e3c;
+}
+
+.post-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.card-actions button {
+  background-color: transparent;
+  border: 1px solid #8b5e3c;
+  color: #8b5e3c;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.card-actions button:hover {
+  background-color: #8b5e3c;
+  color: white;
+}
+
+.footer {
+  background-color: #8b5e3c;
+  color: #f5efe6;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
